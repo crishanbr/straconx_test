@@ -1,5 +1,7 @@
 from typing import List
 
+from utilidades import clear_screen
+
 class Cliente:
   def __init__(self, nombre, identidad):
     self.nombre = nombre
@@ -18,3 +20,12 @@ class ClientesCrud:
     cliente = Cliente(nombre, identidad)
     self.clientes.append(cliente)
     print("Cliente agregado exitosamente.")
+
+  def eliminar_cliente(self, nombre):
+    clear_screen()
+    for i, cliente in enumerate(self.clientes):
+      if cliente.nombre.lower() == nombre.lower():
+        del self.clientes[i]
+        print(f"Cliente '{nombre}' eliminado correctamente.")
+        return
+    print(f"Cliente '{nombre}' no encontrado.")

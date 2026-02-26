@@ -24,7 +24,8 @@ def main():
       crud.agregar_cliente()
     elif opcion == "2":
       clear_screen()
-      print("Opción seleccionada: Eliminar cliente")
+      nombre = input("Nombre del cliente a eliminar: ")
+      crud.eliminar_cliente(nombre)
     elif opcion == "3":
       clear_screen()
       print("Opción seleccionada: Listar clientes")
