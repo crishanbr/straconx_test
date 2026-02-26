@@ -27,15 +27,13 @@ def main():
       crud.agregar_cliente()
     elif opcion == "2":
       clear_screen()
-      nombre = input("Nombre del cliente a eliminar: ")
-      crud.eliminar_cliente(nombre)
+      crud.eliminar_cliente()
     elif opcion == "3":
       clear_screen()
       crud.listar_clientes()
     elif opcion == "4":
       clear_screen()
-      nombre = input("Nombre del cliente a buscar: ")
-      crud.buscar_cliente(nombre)
+      crud.buscar_cliente()
     elif opcion == "5":
       clear_screen()
       crud.determinar_pais()
