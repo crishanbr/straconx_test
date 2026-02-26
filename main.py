@@ -1,5 +1,7 @@
+from clientes import ClientesCrud
 from utilidades import clear_screen
 
+crud = ClientesCrud()
 
 def mostrar_menu():
   print("\n=== Gestión de Clientes | Menú ===")
@@ -19,7 +21,7 @@ def main():
 
     if opcion == "1":
       clear_screen()
-      print("Opción seleccionada: Agregar cliente")
+      crud.agregar_cliente()
     elif opcion == "2":
       clear_screen()
       print("Opción seleccionada: Eliminar cliente")
