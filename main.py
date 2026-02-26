@@ -28,7 +28,7 @@ def main():
       crud.eliminar_cliente(nombre)
     elif opcion == "3":
       clear_screen()
-      print("Opción seleccionada: Listar clientes")
+      crud.listar_clientes()
     elif opcion == "4":
       clear_screen()
       print("Opción seleccionada: Buscar cliente por nombre")

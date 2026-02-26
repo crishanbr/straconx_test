@@ -29,3 +29,7 @@ class ClientesCrud:
         print(f"Cliente '{nombre}' eliminado correctamente.")
         return
     print(f"Cliente '{nombre}' no encontrado.")
+  
+  def listar_clientes(self):
+    for cliente in self.clientes:
+      print(cliente)
