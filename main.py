@@ -1,8 +1,10 @@
 from clientes import ClientesCrud
 from utilidades import clear_screen
 
+# instancia de la clase para acceder a las funciones y a la lista de clientes
 crud = ClientesCrud()
 
+# Función para mostrar el menú de opciones del script
 def mostrar_menu():
   print("\n=== Gestión de Clientes | Menú ===")
   print("1.- Agregar cliente")
@@ -14,6 +16,7 @@ def mostrar_menu():
   print("==================================")
   print("Seleccione una opción (1-6): ", end="")
 
+# Función primcipal para mostrar el menú y navegar entre las opciones
 def main():
   while True:
     mostrar_menu()
@@ -35,7 +38,7 @@ def main():
       crud.buscar_cliente(nombre)
     elif opcion == "5":
       clear_screen()
-      print("Opción seleccionada: Determinar país de un cliente")
+      crud.determinar_pais()
     elif opcion == "6":
       clear_screen()
       print("Saliendo del programa. ¡Hasta luego!")
