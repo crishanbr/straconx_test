@@ -31,7 +31,8 @@ def main():
       crud.listar_clientes()
     elif opcion == "4":
       clear_screen()
-      print("Opción seleccionada: Buscar cliente por nombre")
+      nombre = input("Nombre del cliente a buscar: ")
+      crud.buscar_cliente(nombre)
     elif opcion == "5":
       clear_screen()
       print("Opción seleccionada: Determinar país de un cliente")

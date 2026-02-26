@@ -33,3 +33,11 @@ class ClientesCrud:
   def listar_clientes(self):
     for cliente in self.clientes:
       print(cliente)
+  
+  def buscar_cliente(self, nombre):
+    clear_screen()
+    for cliente in self.clientes:
+      if cliente.nombre.lower() == nombre.lower():
+        print(cliente)
+        return
+    print(f"Cliente '{nombre} no encontrado")
